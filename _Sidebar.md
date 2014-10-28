@@ -1,6 +1,6 @@
-* Inicio
-* Requisitos
- * Instalación
-* Prácticas
- * Práctica 1
- * Práctica 2
+* [Inicio](Home)
+* [Requisitos](Requisitos)
+ * [Instalación]()
+* [Prácticas]()
+ * [Práctica 1]()
+ * [Práctica 2]()
