@@ -2,10 +2,6 @@
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall04.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall04.png)
 
-![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall06.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall06.png)
-
-![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall07.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall07.png)
-
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall08.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall08.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png)
