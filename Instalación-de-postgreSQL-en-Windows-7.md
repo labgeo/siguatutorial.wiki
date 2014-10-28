@@ -1,0 +1,1 @@
+![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall01.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall01.png)
