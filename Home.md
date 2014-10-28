@@ -4,6 +4,7 @@ Digitalización, edición y preparación de geometría vectorial de edificios pa
 
 *[Requisitos](Requisitos)
  * [Instalación de postgreSQL en Windows 7](Instalación de postgreSQL en Windows 7)
+
 *[Práctica 1]()
 
 *[Práctica 2]()
