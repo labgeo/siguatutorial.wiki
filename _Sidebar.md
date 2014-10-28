@@ -1,6 +1,6 @@
 * [Inicio](Home)
 * [Requisitos](Requisitos)
- * [Instalación]()
+ * [Instalación de postgreSQL en Windows 7](Instalación de postgreSQL en Windows 7)
 * [Prácticas]()
  * [Práctica 1]()
  * [Práctica 2]()
