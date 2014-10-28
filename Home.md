@@ -1,6 +1,9 @@
 Introducción
+
 [Requisitos](Requisitos)
+
 Práctica 1
+
 Práctica 2
 
 
