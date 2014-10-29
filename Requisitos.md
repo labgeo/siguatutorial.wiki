@@ -7,6 +7,6 @@ OpenJump 1.7.1: [http://sourceforge.net/projects/jump-pilot/files/OpenJUMP/1.7.1
 
 PostgreSQL: [http://www.postgresql.org.es/descargas](http://www.postgresql.org.es/descargas)
 
-PostGIS: [http://postgis.net/install](http://postgis.net/install)
+PostGIS: [http://postgis.net](http://postgis.net)
 
-PGAdmin: [http://www.pgadmin.org/download/windows.php](http://www.pgadmin.org/download/windows.php)
+PGAdmin: [http://www.pgadmin.org](http://www.pgadmin.org)
