@@ -14,8 +14,12 @@ Antes de instalar nada debemos seleccionar en que versión de postgres vamos a h
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png)
 
-Y ahora dentro de la lista de software a instalar que nos muestra seleccionamos PostgGIS:
+Y ahora dentro de la lista de software a instalar que nos muestra vamos a Spatial Extension y seleccionamos PostgGIS:
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall10.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall10.png)
 
+Preguntará el usuario y contraseña de la base de datos donde instalará la extensión con las funciones.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall16.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall16.png)
+
+Y seguimos avanzando en la instalación presionando el botón siguiente hasta su finalización.
