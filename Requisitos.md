@@ -9,6 +9,7 @@ QGIS Chugiak: [http://www.qgis.org/es/site/](http://www.qgis.org/es/site/)
 OpenJump 1.7.1: [http://sourceforge.net/projects/jump-pilot/files/OpenJUMP/1.7.1/](http://sourceforge.net/projects/jump-pilot/files/OpenJUMP/1.7.1/)
 
 En el caso de PostgreSQL y para Windows, sólo necesitamos descargar éste y nos instala también tanto la extensión de PostGIS como el PgAdmin:
+
 PostgreSQL: [http://www.postgresql.org.es/descargas](http://www.postgresql.org.es/descargas)
 
 PostGIS: [http://postgis.net](http://postgis.net)
