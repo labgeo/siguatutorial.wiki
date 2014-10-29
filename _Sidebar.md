@@ -1,7 +1,7 @@
 * [Inicio](Home)
 * [Introducción](Introducción)
 * [Requisitos](Requisitos)
- * [Instalación de QGIS 2.4 en Windows 7](Instalación de QGIS 2.4 en Windows)
+ * [Instalación de QGIS 2.4 en Windows 7](Instalación de QGIS 2.4 en Windows 7)
  * [Instalación de OpenJump en Windows 7](Instalación de OpenJump en Windows 7)
  * [Instalación de postgreSQL en Windows 7](Instalación de postgreSQL en Windows 7)
  * [Creación de una base de datos espacial](Creación de una base de datos espacial)
