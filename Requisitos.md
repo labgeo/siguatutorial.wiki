@@ -1,6 +1,6 @@
 ## Requisitos para la correcta realización de la práctica
 
-Para la realización de las prácticas necesitamos el siguiente software, que será descargado de sus páginas webs correspondientes. En general el proceso es simple, pero en caso de que haya que tener en cuenta algún detalle, se procede a explicar su instalación.
+Para la realización de las prácticas necesitamos el siguiente software, que será descargado de sus páginas webs correspondientes. En general el proceso de instalación de cada uno es simple, pero en caso de que haya que tener en cuenta algún detalle, se procede a explicar su instalación.
 
 LibreCAD: [http://librecad.org/cms/home.html](http://librecad.org/cms/home.html) 
 
