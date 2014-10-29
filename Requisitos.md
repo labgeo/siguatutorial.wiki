@@ -1,6 +1,7 @@
 ## Requisitos para la correcta realización de la práctica
 
 Para la realización de las prácticas necesitamos el siguiente software, que será descargado de las webs correspondientes:
+
 LibreCAD: [http://librecad.org/cms/home.html](http://librecad.org/cms/home.html) 
 
 QGIS Chugiak: [http://www.qgis.org/es/site/](http://www.qgis.org/es/site/)
