@@ -1,1 +1,4 @@
-Instalación de QGIS 2.4 en Windows
+![https://github.com/labgeo/siguatutorial/blob/master/img/qgisinstall01.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgisinstall01.png)
+
+![https://github.com/labgeo/siguatutorial/blob/master/img/qgisinstall05.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgisinstall05.png)
+
