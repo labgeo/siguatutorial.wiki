@@ -1,12 +1,15 @@
 ## Requisitos para la correcta realización de la práctica
+
+Para la realización de las prácticas necesitamos el siguiente software, que será descargado de las webs correspondientes:
 LibreCAD: [http://librecad.org/cms/home.html](http://librecad.org/cms/home.html) 
 
 QGIS Chugiak: [http://www.qgis.org/es/site/](http://www.qgis.org/es/site/)
 
 OpenJump 1.7.1: [http://sourceforge.net/projects/jump-pilot/files/OpenJUMP/1.7.1/](http://sourceforge.net/projects/jump-pilot/files/OpenJUMP/1.7.1/)
 
+En el caso de PostgreSQL y para Windows, sólo necesitamos descargar éste y nos instala también tanto la extensión de PostGIS como el PgAdmin:
 PostgreSQL: [http://www.postgresql.org.es/descargas](http://www.postgresql.org.es/descargas)
 
 PostGIS: [http://postgis.net](http://postgis.net)
 
-PGAdmin: [http://www.pgadmin.org](http://www.pgadmin.org)
+PgAdmin: [http://www.pgadmin.org](http://www.pgadmin.org)
