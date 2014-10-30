@@ -1,3 +1,6 @@
+
+[https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.sql](https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.sql)
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup01.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup01.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup02.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup02.png)
@@ -7,8 +10,6 @@
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup04.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup04.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup05.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup05.png)
-
-[https://github.com/labgeo/siguatutorial/blob/master/data/sig0015pb.sql](https://github.com/labgeo/siguatutorial/blob/master/data/sig0015pb.sql)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup06.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup06.png)
 
