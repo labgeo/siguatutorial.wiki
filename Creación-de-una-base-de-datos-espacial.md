@@ -30,12 +30,18 @@ Ya tenemos la base de datos creada y con la extensión de PostGIS cargada. Selec
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup08.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup08.png)
 
-Desde el administrador de consultas, seleccionamos
+Antes de seguir desde el siguiente enlace nos descargamos una backup de la base de datos. Para ello botón derecho sobre el enlace y **Guardar enlace como...**, y lo guardamos en nuestro ordenador.
 
 [https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.sql](https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.sql)
 
+Desde el administrador de consultas, seleccionamos abrir archivo y seleccionamos el archivo que hemos descargado.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup09.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup09.png)
 
+Una vez cargado lo veremos en el editor de consultas, y la ejecutamos con el botón **Execute query**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup10.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup10.png)
+
+Comprobamos que ha funcionado correctamente, y para ello vamos a la tabla **sig0015pb** y nos deberán aparecer 330 filas.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup11.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup11.png)
