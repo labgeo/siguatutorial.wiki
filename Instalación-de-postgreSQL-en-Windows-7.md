@@ -14,11 +14,11 @@ Antes de instalar el software adicional deberemos seleccionar en que servidor de
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall09.png)
 
-Y ahora dentro de la lista de software a instalar que nos muestra vamos a **Spatial Extension** y seleccionamos **PostgGIS**:
+Y ahora dentro de la lista de software a instalar que nos muestra vamos a **Spatial Extensions** y seleccionamos **PostgGIS**:
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall10.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall10.png)
 
-Preguntará el usuario y contraseña de la base de datos donde se añadirá la extensión con las funciones espaciales.
+Preguntará el usuario y contraseña de la base de datos donde se añadirá la extensión con las funciones espaciales. El usuario postgres, y la contraseña la introducida al inicio de nuestra instalación.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/pginstall16.png](https://github.com/labgeo/siguatutorial/blob/master/img/pginstall16.png)
 
