@@ -1,4 +1,4 @@
-Iniciamos el PgAdmin y en la ventana principal seleccionamos el servidor de base de datos al cual nos queremos conectar, en nuestro caso será localhost.
+Iniciamos el PgAdmin y en la ventana principal seleccionamos el servidor de base de datos al cual nos queremos conectar, en nuestro caso será localhost. Para ello desplegamos el árbol de **Servers** y seleccionamos PostgreSQL 9.3 (localhost:5432), presionamos el botón derecho del ratón y seleccionamos **Connect**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup01.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup01.png)
 
@@ -22,7 +22,7 @@ Una vez creada, seleccionamos el nodo **Extensions**, botón derecho y seleccion
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup06.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup06.png)
 
-En esta nueva ventana seleccionamos la extensión de **PostGIS** y presionamos el botón **OK**.
+En esta nueva ventana seleccionamos la extensión de **postgis** y presionamos el botón **OK**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup07.png](https://github.com/labgeo/siguatutorial/blob/master/img/dbsetup07.png)
 
