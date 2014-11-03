@@ -1,1 +1,1 @@
-El objetivo de las siguientes prácticas es aprender la diferencia entre un CAD y un GIS, y cómo adecuar la información gráfica que viene de un fichero CAD para su inclusión en un Sistema de Información Geográfica.
+Vamos a aprender la diferencia entre un CAD y un GIS, y cómo adecuar la información gráfica que viene de un fichero CAD para su inclusión en un Sistema de Información Geográfica. Las prácticas están guiadas por la presente wiki y con apoyo de profesorado.
