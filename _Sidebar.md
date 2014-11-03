@@ -7,4 +7,5 @@
  * [Creación de una base de datos espacial](Creación de una base de datos espacial)
 * [Prácticas]()
  * [Sesión 1](Sesión 1)
+   * [Práctica 1](Práctica 1)
  * [Práctica 2]()
