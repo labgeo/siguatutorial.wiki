@@ -1,14 +1,29 @@
+Abrimos QGIS y seleccionamos el botón **Añadir capas PostGIS**:
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup01.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup01.png)
 
+Se abrirá un nuevo formulario y vamos a **Nueva**:
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup02.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup02.png)
+
+En esta nueva ventana introducimos los parámetros con los que nos vamos a conectar a nuestra base de datos sigua. Los campos deben quedar igual que en la siguiente imagen:
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup03.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup03.png)
 
+Una vez configurada la conexión a la base de datos usamos el botón **Conectar** para probar esta conexión, si nos devuelve una tabla es que está correcta, y usamos el botón **Cerrar** de este formulario.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup04.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup04.png)
+
+Vamos ahora al administrador de bases de datos de QGIS, para ello dentro de **Bases de datos** > **Administrador de BBDD** > **Administrador de BBDD**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup05.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup05.png)
 
+Una vez accedamos desplegamos el nodo ***sigua*** y seleccionamos la tabla ***sig0015pb*** y luego abrimos la **ventana SQL**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup06.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup06.png)
+
+Una vez dentro escribimos la siguiente sentencia SQL:
+
+`Select gid, [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html)(geometria) as geom from sig005pb;`
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png)
 
