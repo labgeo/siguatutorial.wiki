@@ -6,5 +6,5 @@
  * [Instalación de postgreSQL en Windows 7](Instalación de postgreSQL en Windows 7)
  * [Creación de una base de datos espacial](Creación de una base de datos espacial)
 * [Prácticas]()
- * [Práctica 1]()
+ * [Sesión 1](Sesión 1)
  * [Práctica 2]()
