@@ -23,7 +23,9 @@ Una vez accedamos desplegamos el nodo ***sigua*** y seleccionamos la tabla ***si
 
 Una vez dentro escribimos la siguiente sentencia SQL:
 
-`Select gid, [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html)(geometria) as geom from sig005pb;`
+`Select gid, st_boundary(geometria) as geom from sig005pb;`
+
+La función [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html) nos devolverá los límites de cada geometría.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png)
 
