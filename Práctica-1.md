@@ -25,8 +25,11 @@ Una vez dentro escribimos la siguiente sentencia SQL:
 
 `Select gid, st_boundary(geometria) as geom from sig005pb;`
 
-La función [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html) nos devolverá los límites de cada geometría.
+La función [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html) nos devolverá los límites de cada geometría. Para ejecutar la consulta le damos al botón **Ejecutar** o presionamos la tecla F5.
 
+Una vez la tenemos hecha, nos mostrará el resultado. Ahora marcamos la opción **Cargar como capa nueva**, y elejimos *gid* como **Columna con valores enteros únicos** y *geometria* como **Columna con geometría**.
+
+Le damos un nombre al archivo, en este caso ***sig0015pb_boundaries*** y le damos al botón **¡Cargar ahora!**.
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png)
