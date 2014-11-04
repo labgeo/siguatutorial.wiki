@@ -49,10 +49,14 @@ Seguramente una vez cargado el archivo DXF no se vea nada. Desde **Ver** selecci
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup12.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup12.png)
 
-Antes de empezar a trabajar con LibreCAD vamos a configurar el entorno. Vamos a **Editar** y seleccionamos **Propiedades del Dibujo Actual**
+Antes de empezar a trabajar con LibreCAD vamos a configurar el entorno. Vamos a **Editar** y seleccionamos **Propiedades del Dibujo Actual**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup13.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup13.png)
 
+Debemos seleccionar en la **Unidad de dibujo** la opción de ***Metros***.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup14.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup14.png)
+
+Y por último guardamos estas modificaciones, para ello en **Archivo** seleccionamos la opción **Guardar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup15.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup15.png)
