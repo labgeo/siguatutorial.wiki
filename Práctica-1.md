@@ -33,9 +33,11 @@ Le damos un nombre al archivo, en este caso ***sig0015pb_boundaries*** y le damo
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup07.png)
 
-Una vez haya sido cargada, la visualizamos, y en el visor de capas, la seleccionamos con el botón derecho y vamos a **Guardar como...** y se nos abrirá un nuevo cuadro de dialogo.
+Una vez haya sido cargada, la visualizamos, y en el visor de capas, la seleccionamos con el botón derecho y vamos a **Guardar como...** y se nos abrirá un nuevo cuadro de diálogo.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png)
+
+En este nuevo formulario seleccionamos el formato
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup09.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup09.png)
 
