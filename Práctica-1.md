@@ -37,13 +37,19 @@ Una vez haya sido cargada, la visualizamos, y en el visor de capas, la seleccion
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup08.png)
 
-En este nuevo formulario seleccionamos el formato
+En este nuevo formulario seleccionamos el formato del archivo que será ***AutoCAD DXF***, le damos la ruta donde se guardará y un nombre, *sig0015pb.dxf*, y por último seleccionamos el **SRC** como ***SRC de la capa***. Y para terminar le damos al botón **Aceptar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup09.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup09.png)
 
+Abrimos ahora el LibreCAD, y vamos a abrir el archivo DXF que acabamos de guardar con QGIS. Desde **Archivo** seleccionamos **Abrir**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup11.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup11.png)
 
+Seguramente una vez cargado el archivo DXF no se vea nada. Desde **Ver** seleccionamos **Ajustar todo**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup12.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup12.png)
+
+Antes de empezar a trabajar con LibreCAD vamos a configurar el entorno. Vamos a **Editar** y seleccionamos **Propiedades del Dibujo Actual**
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup13.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup13.png)
 
