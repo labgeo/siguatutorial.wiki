@@ -1,0 +1,1 @@
+## Simplificación de tabiquería mediante acuerdos
