@@ -26,6 +26,6 @@ Por norma general, cuando estemos ejecutando un comando y necesitemos cancelar o
 Lo datos CAD suelen estructurarse en **capas**.  
 La **capa actual o activa** es la capa de trabajo, es decir, aquella que recibe toda geometría nueva que se digitalice. 
 Para completar correctamente los ejercicios prácticos nuestra capa de trabajo es **SIG0015PB**. Debemos asegurarnos de que sea siempre nuestra capa actual manteniéndola seleccionada en la *Lista de capas*.  
-![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0001.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0001.png)
+![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0001.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0001.png)  
 Un simple vistazo a la barra inferior de estado también nos informa en todo momento de cuál es la capa actual.  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0002.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0002.png)
