@@ -18,17 +18,28 @@ Ahora lo siguiente es cerrar el tabique. Seleccionamos de nuevo **Mostrar la bar
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0304.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0304.png)
 
-
-
+Y elegimos **Línea con dos puntos**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0305.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0305.png)
 
-
+Una vez seleccionada esta herramienta, debemos marcar la opción **Snap on Endpoints**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0306.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0306.png)
 
+Ahora dibujamos el nuevo tabique. Seleccionamos el primer punto tal como se muestra en la siguiente imagen con el botón izquierdo del ratón.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0307.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0307.png)
+
+Y antes de dibujar el segundo punto, marcamos **Restrict Horizontal**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0308.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0308.png)
 
+Y creamos el segundo punto tal como se muestra en la imagen:
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0309.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0309.png)
+
+![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0310.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0310.png)
+
+Y por último guardamos el fichero desde **Archivo**, y **Guardar**.
+
+![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0311.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0311.png)
