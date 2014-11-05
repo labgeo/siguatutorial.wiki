@@ -5,11 +5,18 @@ El acceso lo podemos encontrar en la siguiente imagen:
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0201.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0201.png)
 
 Una vez localizado hacemos zoom con la rueda del ratón, hasta verlo ampliado. Lo seleccionamos con el botón izquierdo del ratón, y le damos al botón ***Supr*** del teclado.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0202.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0202.png)
+
+Al igual que en la práctica anterior, vamos a cerrar el tabique. Seleccionamos **Mostrar la barra de herramientas: "Líneas"**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0203.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0203.png)
 
+Y ahora elegimos de nuevo **Línea con dos puntos**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0204.png)
+
+A diferencia de la anterior práctica, el snap que vamos a seleccionar es **Snap Middle**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0205.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0205.png)
 
