@@ -8,9 +8,13 @@ También existe un [Manual en línea de la versión 2](http://wiki.librecad.org/
 ## Breve guía operativa
 A continuación ofrecemos unos cuantas instrucciones simples que nos permitirán operar con el interfaz de usuario y resolver los ejercicios prácticos sin mayores dificultades.
 
-### Operaciones básicas de visualización
+#### Operaciones básicas de visualización
 * Haremos girar la rueda del *mouse* para realizar *Zoom acercar* y *Zoom alejar*
 * Mantendremos presionada la rueda del *mouse* y moveremos el cursor para desplazar el centro de la vista (*Panning*)
 * Para realizar *Zoom* a toda la extensión del dibujo usaremos la herramienta *Ajustar todo* desde el menú *Ver* o desde la barra de botones de visualización
 
-### Digitalización y manipulación geométrica
+#### Operaciones de selección
+* El estado inicial o comando por defecto es escuchar eventos de *click* del *mouse* para **seleccionar geometrías** en la ventana de dibujo
+* La selección es acumulativa: si el objeto no estaba previamente seleccionado se añade a la selección; si el objeto estaba previamente seleccionado entonces se deselecciona
+* Es posible seleccionar geometrías definiendo una ventana: si la ventana se define de **izquierda a derecha** sólo se seleccionan los objetos totalmente contenidos en la caja; si la ventana se define de **derecha a izquierda** se seleccionan todos los objetos que tocan la caja
+* Podemos deseleccionar todo presionando sucesivamente la tecla **[Esc]**
