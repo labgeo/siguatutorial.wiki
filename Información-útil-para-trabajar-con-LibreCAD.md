@@ -22,7 +22,7 @@ A continuación ofrecemos unos cuantas instrucciones simples que nos permitirán
 #### Cómo terminar y volver al estado inicial desde un comando activo
 Por norma general, cuando estemos ejecutando un comando y necesitemos cancelar o terminar la operativa, presionaremos sucesivamente la tecla **[Esc]** o el **botón derecho** del *mouse* hasta regresar al estado inicial o comando por defecto de la aplicación.
 
-#### Atención a la capa activa
+#### ¡Atención a la capa activa!
 Lo datos CAD suelen estructurarse en **capas**.  
 La **capa actual o activa** es la capa de trabajo, es decir, aquella que recibe toda geometría nueva que se digitalice. 
 Para completar correctamente los ejercicios prácticos nuestra capa de trabajo es **SIG0015PB**. Debemos asegurarnos de que sea siempre nuestra capa actual manteniéndola seleccionada en la *Lista de capas*.  
