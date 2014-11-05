@@ -18,3 +18,6 @@ A continuación ofrecemos unos cuantas instrucciones simples que nos permitirán
 * La selección es acumulativa: si el objeto no estaba previamente seleccionado se añade a la selección; si el objeto estaba previamente seleccionado entonces se deselecciona
 * Es posible seleccionar geometrías definiendo una ventana: si la ventana se define de **izquierda a derecha** sólo se seleccionan los objetos totalmente contenidos en la caja; si la ventana se define de **derecha a izquierda** se seleccionan todos los objetos que tocan la caja
 * Podemos deseleccionar todo presionando sucesivamente la tecla **[Esc]**
+
+#### Cómo terminar y volver al estado inicial desde un comando activo
+Por norma general, cuando estemos ejecutando un comando y necesitemos cancelar o terminar la operativa, presionaremos sucesivamente la tecla **[Esc]** o el **botón derecho** del *mouse* hasta regresar al estado inicial o comando por defecto de la aplicación.
