@@ -1,4 +1,12 @@
+## Resolver acceso norte
+
+En esta práctica debemos localizar el acceso norte de la planta, eliminarlo y posteriormente cerrar el tabique.
+
+El acceso norte es la puerta que se muestra en la siguiente imagen.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0101.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0101.png)
+
+Hacemos zoom con la rueda del ratón a esa puerta, y pinchamos con el botón izquierdo sobre éste.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0102.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0102.png)
 
