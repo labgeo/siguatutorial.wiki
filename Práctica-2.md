@@ -11,20 +11,29 @@ Hacemos zoom con la rueda del ratón a esa puerta, y pinchamos con el botón izq
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0102.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0102.png)
 
 Lo siguiente es cerrar el tabique y debemos usar varias herramientas para esta acción. Primero en la barra de herramientas seleccionamos **Mostrar la barra de herramientas: "Líneas"**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0103.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0103.png)
 
 Y elegimos **Línea con dos puntos**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0104.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0104.png)
 
-Una vez seleccionada esta herramienta
+Una vez seleccionada esta herramienta, debemos seleccionar **Snap on Endpoints**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0105.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0105.png)
 
+Ahora ya estamos preparados para dibujar el nuevo tabique. Seleccionamos el primer punto tal como se muestra en la siguiente imagen con el botón izquierdo del ratón.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0106.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0106.png)
+
+Y posteriormente el segundo punto que cerrar el hueco dejado por la puerta eliminada. Una vez seleccionado el segundo punto presionamos el botón derecho del ratón para finalizar la edición.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0107.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0107.png)
 
+Nos aparecerá una línea que cierra el acceso:
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0108.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0108.png)
+
+Y por último guardamos el fichero desde **Archivo**, y **Guardar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0109.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0109.png)
