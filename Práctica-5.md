@@ -14,7 +14,7 @@ Y seleccionamos la herramienta **Recortar / Alargar dos**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png)
 
-Hacemos un zoom
+Nos acercamos a la esquina haciendo zoom con la rueda del ratón, y seleccionamos primero la línea
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png)
 
