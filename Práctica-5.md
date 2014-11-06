@@ -1,10 +1,20 @@
 ## Simplificación de tabiquería mediante acuerdos
 
+Se trata de simplificar los tábiques. Si nos fijamos en las esquinas superior e inferior de la izquierda de la planta los tabiques están partidos. En esta práctica vamos a simplificar la geometría para que sea contínua.
+
+Empezamos por la esquina superior izquierda, donde podemos ver como el tabique aparece partido.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0401.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0401.png)
+
+Vamos a **Mostrar la barra de herramientas: "Modificar"**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0402.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0402.png)
 
+Y seleccionamos la herramienta **Recortar / Alargar dos**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png)
+
+Hacemos un zoom
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png)
 
