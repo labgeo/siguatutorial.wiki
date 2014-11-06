@@ -26,12 +26,21 @@ Vamos ahora a la siguiente esquina, la inferior izquierda.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0406.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0406.png)
 
+Nos acercamos a la esquina haciendo zoom con la rueda del ratón, y seleccionamos primero la línea que va a recortar. En la imagen tenemos en verde la línea seleccionada.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0407.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0407.png)
+
+Seleccionamos la segunda línea, en este caso la que nos muestra la siguiente imagen.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0408.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0408.png)
 
+Nos quedará entonces una línea residual. Tan sencillo como seleccionarla y darle al botón ***Supr*** del teclado. Antes debemos cerciorarnos de no tener seleccionada ninguna herramienta anterior (podemos cancelar con el botón ***Esc***).
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0409.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0409.png)
 
+Resultado de los pasos anteriores:
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0410.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0410.png)
+
+Y por último guardamos el fichero desde **Archivo**, y **Guardar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0411.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0411.png)
