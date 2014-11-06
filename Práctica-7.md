@@ -1,1 +1,1 @@
-## Trasladar elemento de una capa a otra
+## Trasladar geometrías de una capa a otra
