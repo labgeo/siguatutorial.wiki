@@ -10,6 +10,8 @@ Veremos entonces sólo los elementos de las capas marcadas como visibles.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0502.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0502.png)
 
+
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0503.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0503.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0504.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0504.png)
