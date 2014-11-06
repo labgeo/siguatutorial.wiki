@@ -14,11 +14,15 @@ Y seleccionamos la herramienta **Recortar / Alargar dos**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0403.png)
 
-Nos acercamos a la esquina haciendo zoom con la rueda del ratón, y seleccionamos primero la línea
+Nos acercamos a la esquina haciendo zoom con la rueda del ratón, y seleccionamos primero la línea que va a recortar.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0404.png)
 
+En segundo lugar, seleccionamos la línea que va a ser recortada. Llegado a este punto es importante el lado que seleccionamos puesto que será la parte que se conservará. En la imagen siguiente se muestra que lado debemos seleccionar.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0405.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0405.png)
+
+Vamos ahora a la siguiente esquina, la inferior izquierda.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0406.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0406.png)
 
