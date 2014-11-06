@@ -1,3 +1,5 @@
+## Exportación del edificio preexistente a un fichero DXF
+
 Abrimos QGIS y seleccionamos el botón **Añadir capas PostGIS**:
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup01.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup01.png)
