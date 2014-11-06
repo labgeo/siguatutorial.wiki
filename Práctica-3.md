@@ -1,3 +1,5 @@
+## Resolver acceso oeste  
+
 En esta práctica debemos resolver el acceso oeste de la planta del edificio, eliminarlo, y de nuevo cerrar el hueco dejado por este.
 
 El acceso lo podemos encontrar en la siguiente imagen:
