@@ -45,11 +45,13 @@ En la lista de capas seleccionamos ahora la capa *CARPINTERIA* y la eliminamos u
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0611.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0611.png)
 
-En la lista de bloques tenemos dos bloques que corresponden a los accesos exteriores que eliminamos en prácticas anteriores. Seleccionamos uno a uno y los eliminamos con **Eliminar bloque activo**.
+En la lista de bloques tenemos dos bloques que corresponden a los accesos exteriores que eliminamos en prácticas anteriores. Seleccionamos uno a uno y los eliminamos con **Eliminar el bloque activo**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0612.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0612.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0613.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0613.png)
+
+Antes de finalizar la práctica nos aseguramos que tenemos activa la capa *SIG0015PB_AMPLIACION*.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0614.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0614.png)
 
