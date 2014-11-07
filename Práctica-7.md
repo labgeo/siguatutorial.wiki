@@ -1,6 +1,6 @@
 ## Trasladar geometrías de una capa a otra
 
-En esta práctica seguiremos trabajando con las capas. Lo que vamos a pasar la geometría de una capa a otra.
+En esta práctica seguiremos trabajando con las capas. Lo que vamos a hacer es pasar la geometría de una capa a otra.
 
 Primero dejamos activada la visualización de la capa ***CARPINTERIA***.
 
