@@ -1,16 +1,30 @@
 ## Cómo adosar la ampliación al edificio preexistente
 
+Siguiendo con el programa LibreCAD, cargamos el fichero [DXF exportado] (https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working.dxf) anteriormente desde QGIS.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png)
+
+Ahora cargaremos el fichero DXF con la nueva planta ya editada en las prácticas anteriores. Desde **Archivo** vamos a **Importar** y seleccionar **Bloque** y seleccionamos el fichero DXF con la planta.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0702.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0702.png)
 
+Con el botón izquierdo del ratón pinchamos en la pantalla donde se ve en la imagen siguiente y botón derecho del ratón para finalizar la importación.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0703.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0703.png)
+
+Usamos el botón **Ajustar todo**, y veremos la planta original y el bloque que acabamos de añadir.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0704.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0704.png)
 
+Vamos a **Mostrar la barra de herramientas: "Modificar"**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0705.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0705.png)
 
+Y seleccionamos la herramienta **Mover / Copiar**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0706.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0706.png)
+
+
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0707.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0707.png)
 
