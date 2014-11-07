@@ -7,8 +7,8 @@
  * [Creación de una base de datos espacial](Creación de una base de datos espacial)
 * Prácticas
  * Sesión 1
-    * [Práctica 1](Práctica 1)
     * [Información útil para trabajar con LibreCAD](Información útil para trabajar con LibreCAD)
+    * [Práctica 1](Práctica 1)
     * [Práctica 2](Práctica 2)
     * [Práctica 3](Práctica 3)
     * [Práctica 4](Práctica 4)
