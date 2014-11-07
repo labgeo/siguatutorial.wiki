@@ -15,4 +15,5 @@
     * [Práctica 5](Práctica 5)
     * [Práctica 6](Práctica 6)
     * [Práctica 7](Práctica 7)
+    * [Práctica 8](Práctica 8)
  * Sesión 2
