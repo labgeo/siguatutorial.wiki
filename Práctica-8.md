@@ -103,4 +103,6 @@ Y seleccionamos la herramienta **Girar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0735.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0735.png)
 
+Y por último guardamos el fichero desde **Archivo**, y **Guardar**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0736.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0736.png)
