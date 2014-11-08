@@ -40,17 +40,27 @@ Ahora seleccionamos el punto de origen de desplazamiento que lo marcaremos en el
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0710.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0710.png)
 
-El punto de destino, lo marcaremos en el DXF
+El punto de destino, lo marcaremos en el DXF que habiamos abierto tal cual nos muestra la siguiente imagen.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0711.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0711.png)
 
+Nos abrirá ahora un nuevo cuadro de dialogo y seleccionamos la opción **Eliminar original** y le damos al botón **Ok**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0712.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0712.png)
+
+Para terminar con los comandos usados presionamos la tecla ***Esc*** del teclado. Y vemos como ha quedado el desplazamiento que acabamos de hacer.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0713.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0713.png)
 
+Vamos de nuevo a **Mostrar la barra de herramientas: "Modificar"**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0714.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0714.png)
 
+Y seleccionamos la herramienta **Girar**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0715.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0715.png)
+
+
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0716.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork076.png)
 
