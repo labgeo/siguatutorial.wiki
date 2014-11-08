@@ -24,15 +24,23 @@ Y seleccionamos la herramienta **Mover / Copiar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0706.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0706.png)
 
-
+Primero seleccionamos el bloque que acabamos de importar.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0707.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0707.png)
 
+En la barra de herramientas vamos a **Continuar la acción**.
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0708.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0708.png)
+
+Y seleccionamos **Snap on Endpoints**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0709.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0709.png)
 
+Ahora seleccionamos el punto de origen de desplazamiento que lo marcaremos en el bloque como se ve en la siguiente imagen:
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0710.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0710.png)
+
+El punto de destino, lo marcaremos en el DXF
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0711.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0711.png)
 
