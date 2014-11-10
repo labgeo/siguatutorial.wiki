@@ -112,7 +112,7 @@ Desactivamos la visibilidad de la capa 0.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0728.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0728.png)
 
-Y se deberá ver sólo el bloque.
+Y se deberán ver sólo las geometrías del bloque descompuesto en la capa *SIG0015PB_AMPLIACION*.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0729.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0729.png)
 
@@ -124,13 +124,17 @@ Seleccionamos todos los elementos mediante una selección por ventana.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0731.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0731.png)
 
-
+Una vez seleccionadas todas las geometrías de la capa 0 procedemos a eliminarlas con la tecla ***Supr*** del teclado.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0732.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0732.png)
+
+Volvemos a activar la visibilidad de la capa *SIG0015PB_AMPLIACION* y comprobamos que sólo tenemos la ampliación del edificio.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0733.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0733.png)
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0734.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0734.png)
+
+En la lista de bloques eliminamos *working-0* que ahora está vacío.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0735.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0735.png)
 
