@@ -1,6 +1,6 @@
 ## Cómo adosar la ampliación al edificio preexistente
 
-Siguiendo con el programa LibreCAD, cargamos el fichero [DXF exportado] (https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working.dxf) anteriormente desde QGIS.
+Siguiendo con el programa LibreCAD, cargamos el fichero DXF exportado anteriormente desde QGIS.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png)
 
