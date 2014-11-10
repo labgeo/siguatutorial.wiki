@@ -2,6 +2,9 @@
 
 En esta práctica debemos localizar el acceso norte de la planta, eliminarlo y posteriormente cerrar el tabique.
 
+Para empezar nos descargamos el fichero DXF con la geometría de la ampliación del edificio usando el botón derecho del ratón sobre el enlace y seleccionamos **Guardar enlace como...**:
+[https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working.dxf](https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working.dxf)
+
 El acceso norte es la puerta que se muestra en la siguiente imagen.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0101.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0101.png)
