@@ -25,7 +25,7 @@ Una vez accedamos desplegamos el nodo ***sigua*** y seleccionamos la tabla ***si
 
 Una vez dentro escribimos la siguiente sentencia SQL:
 
-`Select gid, st_boundary(geometria) as geom from sig005pb;`
+`Select gid, st_boundary(geometria) as geom from sig0015pb;`
 
 La función [st_boundary](http://postgis.refractions.net/documentation/manual-1.4/ST_Boundary.html) nos devolverá los límites de cada geometría. Para ejecutar la consulta le damos al botón **Ejecutar** o presionamos la tecla F5.
 
