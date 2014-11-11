@@ -11,3 +11,19 @@ Hecho esto, accedemos de nuevo a OpenJUMP y abrimos 2 ficheros *shape*:
 * El que acabamos de descargar y contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
 * El resultado de la poligonización de la práctica anterior (**sig0015pb_ampliacion.shp**).  
   
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0201.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0201.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png)  
+  
+![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png)  
+  
