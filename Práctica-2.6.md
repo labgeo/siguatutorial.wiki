@@ -19,9 +19,11 @@ Hacemos la mismo para la capa **sig0015pb_ampliacion.shp**.
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png)  
   
-Accedemos al editor de esquemas de la capa **sig0015pb.shp** desde el menú contextual **Esquema > Vista / edición del esquema**.  
+Accedemos al editor de esquemas de la capa **sig0015pb.shp** desde el menú contextual **Esquema > Vista / Edición del esquema**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png)  
+  
+Borramos el campo ***gid*** y pulsamos **Aplicar** para modificar el esquema. El campo ***gid*** es una secuencia autonumérica que, por convención, constituye la clave primaria de toda entidad PostGIS. A la hora de volcar datos, es nuestro servidor PostgreSQL/PostGIS quien se encarga de generar automáticamente un ***gid*** único para cada registro insertado. Por tanto, dicho campo no debe estar definido en origen.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png)  
   
