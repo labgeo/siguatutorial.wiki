@@ -27,7 +27,11 @@ Borramos el campo ***gid*** y pulsamos **Aplicar** para modificar el esquema. El
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png)  
   
+Seguidamente, creamos una copia en memoria del esquema de referencia de la base de datos geográfica. Esto se consigue ejecutando **Esquema > Copiar Esquema** desde el menú contextual de la capa **sig0015pb.shp**.  
+  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png)  
+  
+A continuación aplicamos dicho esquema de referencia a la capa de polígonos de la ampliación de la planta del edificio con el que venimos trabajando. Para ello ejecutamos **Esquema > Pegar Esquema** desde el menú contextual de la capa **sig0015pb_ampliacion.shp**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png)  
   
