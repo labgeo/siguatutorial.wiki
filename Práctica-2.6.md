@@ -39,6 +39,7 @@ Sólo resta comprobar que el esquema de atributos de la ampliación de la planta
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png)  
   
-Por último, comprobaremos que existe un campo ***ID*** que es ajeno al esquema de referencia. Este campo es el identificador de *cara topológica* que se almacena al exportar a formato *shape* la capa resultante de la estructura de *grafo plano*. Borramos el campo ***ID*** y pulsamos **Aplicar** para modificar el esquema.
+Por último, comprobaremos que existe un campo ***ID*** que es ajeno al esquema de referencia. Este campo es el identificador de *cara topológica* que se almacena al exportar a formato *shape* la capa resultante de la estructura de *grafo plano*. Borramos el campo ***ID*** y pulsamos **Aplicar** para modificar el esquema.  
+  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png)  
   
