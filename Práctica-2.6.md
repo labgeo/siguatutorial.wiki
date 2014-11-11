@@ -8,5 +8,6 @@ Para ello disponemos de una exportación directa de la entidad PostGIS **sig0015
 A continuación descomprimimos en nuestra directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
 
 Hecho esto, accedemos de nuevo a OpenJUMP y abrimos 2 ficheros *shape*:  
-* El que contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
+* El que acabamos de descargar y contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
 * El resultado de la poligonización de la práctica anterior (**sig0015pb_ampliacion.shp**).  
+  
