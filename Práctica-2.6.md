@@ -5,5 +5,5 @@ El resultado de la práctica anterior es un conjunto de datos válidos geométri
 Para ello disponemos de una exportación directa de la entidad PostGIS **sig0015pb** a formato *shape*. Descargamos el archivo comprimido haciendo click con el botón derecho en este enlace y seleccionando ***Guardar enlace como***. A continuación descomprimimos en nuestra directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
 
 Hecho esto, accedemos de nuevo OpenJUMP y abrimos 2 ficheros *shape*:  
-1. El que contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
-2. El resultado de la poligonización de la práctica anterior (**sig0015pb_ampliacion.shp**).  
+* El que contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
+* El resultado de la poligonización de la práctica anterior (**sig0015pb_ampliacion.shp**).  
