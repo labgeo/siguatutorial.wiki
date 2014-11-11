@@ -21,5 +21,4 @@
     * [Práctica 2.2](Práctica 2.2)
     * [Práctica 2.3](Práctica 2.3)
     * [Práctica 2.4](Práctica 2.4)
-    * [Práctica 2.5](Práctica 2.5)
     * [Práctica 2.6](Práctica 2.6)
