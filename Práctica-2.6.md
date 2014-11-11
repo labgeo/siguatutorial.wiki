@@ -11,15 +11,15 @@ Hecho esto, accedemos de nuevo a OpenJUMP y abrimos 2 ficheros *shape*:
 * El que acabamos de descargar y contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
 * El resultado de la poligonización de la práctica anterior (**sig0015pb_ampliacion.shp**).  
   
-Ponemos la capa **sig0015pb.shp** en modo **Editable**.  
+Ponemos la capa **sig0015pb** en modo **Editable**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0201.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0201.png)  
 
-Hacemos la mismo para la capa **sig0015pb_ampliacion.shp**.  
+Hacemos la mismo para la capa **sig0015pb_ampliacion**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png)  
   
-Accedemos al editor de esquemas de la capa **sig0015pb.shp** desde el menú contextual **Esquema > Vista / Edición del esquema**.  
+Accedemos al editor de esquemas de la capa **sig0015pb** desde el menú contextual **Esquema > Vista / Edición del esquema**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png)  
   
@@ -27,15 +27,18 @@ Borramos el campo ***gid*** y pulsamos **Aplicar** para modificar el esquema. El
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png)  
   
-Seguidamente, creamos una copia en memoria del esquema de referencia de la base de datos geográfica. Esto se consigue ejecutando **Esquema > Copiar Esquema** desde el menú contextual de la capa **sig0015pb.shp**.  
+Seguidamente, creamos una copia en memoria del esquema de referencia de la base de datos geográfica. Esto se consigue ejecutando **Esquema > Copiar Esquema** desde el menú contextual de la capa **sig0015pb**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0205.png)  
   
-A continuación aplicamos dicho esquema de referencia a la capa de polígonos de la ampliación de la planta del edificio con el que venimos trabajando. Para ello ejecutamos **Esquema > Pegar Esquema** desde el menú contextual de la capa **sig0015pb_ampliacion.shp**.  
+A continuación aplicamos dicho esquema de referencia a la capa de polígonos de la ampliación de la planta del edificio con el que venimos trabajando. Para ello ejecutamos **Esquema > Pegar Esquema** desde el menú contextual de la capa **sig0015pb_ampliacion**.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0206.png)  
   
+Sólo resta comprobar que el esquema de atributos de la ampliación de la planta de nuestro edificio es conforme al esquema de referencia. Por tanto, accedemos al editor de esquemas de la capa **sig0015pb** desde el menú contextual **Esquema > Vista / Edición del esquema**.  
+  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0207.png)  
   
+Por último, comprobaremos que existe un campo ***ID*** que es ajeno al esquema de referencia. Este campo es el identificador de *cara topológica* que se almacena al exportar a formato *shape* la capa resultante de la estructura de *grafo plano*. Borramos el campo ***ID*** y pulsamos **Aplicar** para modificar el esquema.
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0208.png)  
   
