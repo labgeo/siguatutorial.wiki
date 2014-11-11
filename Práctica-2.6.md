@@ -19,7 +19,8 @@ Hacemos la mismo para la capa **sig0015pb_ampliacion.shp**.
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0202.png)  
   
-
+Accedemos al editor de esquemas de la capa **sig0015pb.shp** desde el menú contextual **Esquema > Vista / edición del esquema**.  
+  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0203.png)  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0204.png)  
