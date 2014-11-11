@@ -5,11 +5,15 @@ Para ello ejecutamos OpenJUMP y cargamos el fichero *shape* creado en la prácti
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0101.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0101.png)  
   
-A continuación abrimos desde el menú **Herramientas > Edición Geometría > Convertir** la herramienta ***Grafo Plano***. Esta herramienta permite generar en memoria una estructura de tipo *arco/nodo* en la que se almacena topología vectorial. El *input* es la capa *working_clean* que acabamos de cargar y, como parámetro de salida, únicamente marcamos *Calcular caras*.  
+A continuación abrimos desde el menú **Herramientas > Edición Geometría > Convertir** la herramienta ***Grafo Plano***.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0102.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0102.png)  
   
+Esta herramienta permite generar en memoria una estructura de tipo *arco/nodo* en la que se almacena topología vectorial. El *input* es la capa **working_clean** que acabamos de cargar y, como parámetro de salida, únicamente marcamos **Calcular caras**. Presionamos **OK**  para ejecutar.  
+  
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0103.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0103.png)  
+  
+El resultado es una capa denominada ***working_clean_Cara*** con la representación de las 72 *caras topológicas* que conforman la planta de nuestro edificio.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png)  
   
