@@ -13,9 +13,11 @@ Esta herramienta permite generar en memoria una estructura de tipo *arco/nodo* e
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0103.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0103.png)  
   
-El resultado es una capa denominada ***working_clean_Cara*** con la representación de las 72 *caras topológicas* que conforman la planta de nuestro edificio.  
+El resultado es una capa denominada ***working_clean_Cara*** con la representación geométrica de las 72 *caras topológicas* que conforman la ampliación de la planta de nuestro edificio.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png)  
+  
+Para terminar, guardamos en disco la capa ***working_clean_Cara*** como un fichero *shape* denominado ***sig0015pb_ampliacion.shp***, donde se almacenarán las 72 *caras topológicas* resultantes como un conjunto de polígonos adyacentes. Este conjunto es válido para representar la ampliación de la planta del edificio en la base de datos geográfica.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0105.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0105.png)  
   
