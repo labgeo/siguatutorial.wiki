@@ -5,7 +5,7 @@ El resultado de la práctica anterior es un conjunto de datos válidos geométri
 Para ello disponemos de una exportación directa de la entidad PostGIS **sig0015pb** a formato *shape*. Descargamos el archivo comprimido haciendo click con el botón derecho y seleccionando ***Guardar enlace como*** en el siguiente enlace:  
 [https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.zip](https://github.com/labgeo/siguatutorial/raw/master/data/sig0015pb.zip)  
   
-A continuación descomprimimos en nuestra directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
+A continuación descomprimimos en nuestro directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
 
 Hecho esto, accedemos de nuevo a OpenJUMP y abrimos 2 ficheros *shape*:  
 * El que acabamos de descargar y contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
