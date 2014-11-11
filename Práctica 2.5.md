@@ -17,7 +17,7 @@ El resultado es una capa denominada ***working_clean_Cara*** con la representaci
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0104.png)  
   
-Para terminar, guardamos en disco la capa ***working_clean_Cara*** como un fichero *shape* denominado ***sig0015pb_ampliacion.shp***, donde se almacenarán las 72 *caras topológicas* resultantes como un conjunto de polígonos adyacentes. Este conjunto es válido para representar la ampliación de la planta del edificio en la base de datos geográfica.  
+Para terminar, guardamos en disco la capa ***working_clean_Cara*** como un fichero *shape* denominado ***sig0015pb_ampliacion.shp***, donde se almacenarán las 72 *caras topológicas* resultantes como un conjunto de polígonos adyacentes. Este conjunto es válido para representar la ampliación de la planta del edificio en la base de datos geográfica, tanto desde el punto de vista geométrico como desde el  topológico.  
   
 ![https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0105.png](https://github.com/labgeo/siguatutorial/blob/master/img/openjumpwork0105.png)  
   
