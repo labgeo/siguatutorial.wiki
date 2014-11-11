@@ -1,7 +1,5 @@
 ## Cargar el DXF en QGIS
 
-Al terminar la sesión 1 hemos sido capaces de limpiar nuestro DXF y de georeferenciarlo. Lo siguiente será cargar éste en QGIS.
-
 Abrimos el QGIS y preparamos el área de trabajo. Primero cambiaremos el sistema de referencia al de nuestro fichero DXF. Pulsamos el botón **Estado del SRC. Pulse para abrir el diálogo de sistema de referencia de coordenadas**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0101.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0101.png)
@@ -10,7 +8,7 @@ Se nos abrirá un nuevo cuadro de diálogo en el que seleccionaremos el sistema 
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0102.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0102.png)
 
-Seleccionamos **Añadir capa vectorial**.
+Seleccionamos **Añadir capa vectorial**. Esta capa vectorial será un fichero DXF que debemos de descargarnos desde aquí , para ello pulsamos con el botón derecho del ratón sobre el y elegimos **Guardar enlace como...**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0103.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0103.png)
 
