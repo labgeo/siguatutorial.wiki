@@ -1,6 +1,6 @@
 ## Cargar el DXF en QGIS
 
-Abrimos el QGIS y preparamos el área de trabajo. Primero cambiaremos el sistema de referencia al de nuestro fichero DXF. Pulsamos el botón **Estado del SRC. Pulse para abrir el diálogo de sistema de referencia de coordenadas**.
+Abrimos el QGIS y preparamos el área de trabajo. Primero cambiaremos el sistema de referencia del área de trabajo. Pulsamos el botón **Estado del SRC. Pulse para abrir el diálogo de sistema de referencia de coordenadas**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0101.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0101.png)
 
