@@ -2,7 +2,10 @@
   
 El resultado de la práctica anterior es un conjunto de datos válidos geométrica y topológicamente, pero no así desde el punto de vista de su esquema de atributos alfanuméricos, que en todo caso debe coincidir con el esquema de la entidad **sig0015pb** definida en la base de datos PostgreSQL / PostGIS. Aunque lo podemos definir de forma manual, en esta última práctica veremos cómo automatizar la configuración de dicho esquema.  
   
-Para ello disponemos de una exportación directa de la entidad PostGIS **sig0015pb** a formato *shape*. Descargamos el archivo comprimido haciendo click con el botón derecho en este enlace y seleccionando ***Guardar enlace como***. A continuación descomprimimos en nuestra directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
+Para ello disponemos de una exportación directa de la entidad PostGIS **sig0015pb** a formato *shape*. Descargamos el archivo comprimido haciendo click con el botón derecho y seleccionando ***Guardar enlace como*** en el siguiente enlace:  
+  
+  
+A continuación descomprimimos en nuestra directorio de usuario y comprobamos que hemos obtenido un fichero **sig0015pb.shp**.  
 
 Hecho esto, accedemos de nuevo a OpenJUMP y abrimos 2 ficheros *shape*:  
 * El que contiene el esquema de atributos de referencia (**sig0015pb.shp**).  
