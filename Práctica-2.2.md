@@ -20,7 +20,7 @@ En este cuadro de diálogo debemos seleccionar la región predeterminada para GR
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0205.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0205.png)
 
-
+En ***Nuevo directorio de mapas*** le damos un nombre de usuario. 
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0206.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0206.png)
 
