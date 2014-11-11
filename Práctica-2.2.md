@@ -1,4 +1,4 @@
-## Cargar un proyecto en GRASS
+## Crear un proyecto en GRASS
 
 En la barra de herramientas seleccionamos **Nuevo directorio de mapas**.
 
