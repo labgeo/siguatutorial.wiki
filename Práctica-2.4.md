@@ -11,7 +11,7 @@ El siguiente comando es ***v.clean.snap** que atrapa los nodos situados a una de
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0306.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0306.png)
 
-El siguiente comando que vamos a utilizar es ***v.clean.fmdangles*** que sirve para eliminar nodos colgados de una línea. Usamos como fichero de entrada el anterior de la operación anterior, este es *working_snap* y como nombre de fichero de salida *working_rmdangles* y donde pone **Threshold** y le damos *0.15* de tolerancia. Y pulsamos el botón **Ejecutar**.
+El siguiente comando que vamos a utilizar es ***v.clean.rmdangles*** que sirve para eliminar nodos colgados de una línea. Usamos como fichero de entrada el anterior de la operación anterior, este es *working_snap* y como nombre de fichero de salida *working_rmdangles* y donde pone **Threshold** y le damos *0.15* de tolerancia. Y pulsamos el botón **Ejecutar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0307.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0307.png)
 
