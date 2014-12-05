@@ -7,7 +7,7 @@ Seleccionamos la capa importada *working* y le damos como nombre de salida al fi
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0305.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0305.png)
 
-El siguiente comando es ***v.clean.snap** que atrapa los nodos situados a una determinada tolerancia (5 cm). Usamos como fichero de entrada el anterior de la operación anterior, este es *working_break* y como nombre de fichero de salida *working_snap* y donde pone **Threshold** y le damos *0.05* de tolerancia. Y pulsamos el botón **Ejecutar**.
+El siguiente comando es **v.clean.snap** que atrapa los nodos situados a una determinada tolerancia (5 cm). Usamos como fichero de entrada el anterior de la operación anterior, este es *working_break* y como nombre de fichero de salida *working_snap* y donde pone **Threshold** y le damos *0.05* de tolerancia. Y pulsamos el botón **Ejecutar**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0306.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0306.png)
 
