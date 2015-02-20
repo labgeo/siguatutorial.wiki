@@ -4,7 +4,7 @@ Vamos a importar datos a nuestro espacio de trabajo de GRASS. Usamos el botón *
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0301.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0301.png)
 
-Se abrirá un cuadro de diálogo, y en la pestaña **Árbol de módulos** y desplegamos el nodo ***Importar vectorial a GRASS***, seleccionamos la primera opción **Importar vectorial cargado** y presionamos el botón **Cerrar**.
+Se abrirá un cuadro de diálogo, y en la pestaña **Árbol de módulos** y desplegamos el nodo ***Importar vectorial a GRASS***, seleccionamos la primera opción **Importar vectorial cargado**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0302.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0302.png)
 
