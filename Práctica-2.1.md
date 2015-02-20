@@ -8,7 +8,7 @@ Se nos abrirá un nuevo cuadro de diálogo en el que seleccionaremos el sistema 
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0102.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0102.png)
 
-Seleccionamos **Añadir capa vectorial**. Esta capa vectorial será un fichero DXF que debemos de descargarnos desde [https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_final.dxf](https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_final.dxf), para ello pulsamos con el botón derecho del ratón sobre el y elegimos **Guardar enlace como...**.
+Seleccionamos **Añadir capa vectorial**. Esta capa vectorial será un fichero DXF que debemos de descargarnos desde [https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_final.dxf](https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_final.dxf), para ello pulsamos con el botón derecho del ratón sobre el enlace y elegimos **Guardar enlace como...**.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0103.png](https://github.com/labgeo/siguatutorial/blob/master/img/qgiswork0103.png)
 
