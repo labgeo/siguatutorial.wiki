@@ -11,6 +11,8 @@ En esta nueva ventana introducimos los parámetros con los que nos vamos a conec
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup03.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup03.png)
 
+[En OSGeo el nombre de usuario es user]
+
 Una vez configurada la conexión a la base de datos usamos el botón **Conectar** para probar esta conexión, si nos devuelve una tabla es que está correcta, y usamos el botón **Cerrar** de este formulario.
 
 ![https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup04.png](https://github.com/labgeo/siguatutorial/blob/master/img/basedxfsetup04.png)
