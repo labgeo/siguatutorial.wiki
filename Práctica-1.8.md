@@ -2,6 +2,9 @@
 
 Siguiendo con el programa LibreCAD, cargamos el fichero DXF exportado anteriormente desde QGIS. Si no lo tenemos, lo descargamos usando el botón derecho del ratón sobre el enlace y seleccionamos **Guardar enlace como...**: [https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_1.8.dxf](https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/working_1.8.dxf)
 
+Fichero base:
+[https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/sig0015pb.dxf](https://raw.githubusercontent.com/labgeo/siguatutorial/master/data/sig0015pb.dxf)
+
 ![https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png](https://github.com/labgeo/siguatutorial/blob/master/img/cadwork0701.png)
 
 Ahora cargaremos el fichero DXF con la nueva planta ya editada en las prácticas anteriores. Desde **Archivo** vamos a **Importar** y seleccionar **Bloque** y seleccionamos el fichero DXF con la planta.
