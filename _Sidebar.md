@@ -2,9 +2,9 @@
 * [Introducción](Introducción)
 * [Requisitos](Requisitos)
  * [Instalación de QGIS 2.4 en Windows 7](Instalación_de_QGIS_2.4_en_Windows_7)
- * [Instalación de OpenJump en Windows 7](Instalación de OpenJump en Windows 7)
- * [Instalación de postgreSQL en Windows 7](Instalación de postgreSQL en Windows 7)
- * [Creación de una base de datos espacial](Creación de una base de datos espacial)
+ * [Instalación de OpenJump en Windows 7](Instalación_de_OpenJump_en_Windows_7)
+ * [Instalación de postgreSQL en Windows 7](Instalación_de_postgreSQL_en_Windows_7)
+ * [Creación de una base de datos espacial](Creación_de_una_base_de_datos_espacial)
 * Prácticas
  * Sesión 1
     * [Práctica 1.1](Práctica_1.1)
