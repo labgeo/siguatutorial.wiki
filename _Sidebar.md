@@ -5,8 +5,7 @@
  * [Instalación de OpenJump en Windows 7](Instalación_de_OpenJump_en_Windows_7)
  * [Instalación de postgreSQL en Windows 7](Instalación_de_postgreSQL_en_Windows_7)
  * [Creación de una base de datos espacial](Creación_de_una_base_de_datos_espacial)
-* Prácticas
- * Sesión 1
+* Sesión 1
     * [Práctica 1.1](Práctica_1.1)
     * [Información útil para trabajar con LibreCAD](Información_útil_para_trabajar_con_LibreCAD)
     * [Práctica 1.2](Práctica_1.2)
@@ -16,7 +15,7 @@
     * [Práctica 1.6](Práctica_1.6)
     * [Práctica 1.7](Práctica_1.7)
     * [Práctica 1.8](Práctica_1.8)
- * Sesión 2
+* Sesión 2
     * [Práctica 2.1](Práctica_2.1)
     * [Práctica 2.2](Práctica_2.2)
     * [Práctica 2.3](Práctica_2.3)
