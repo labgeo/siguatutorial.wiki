@@ -8,7 +8,7 @@
 * Prácticas
  * Sesión 1
     * [Práctica 1.1](Práctica_1.1)
-    * [Información útil para trabajar con LibreCAD](Información útil para trabajar con LibreCAD)
+    * [Información útil para trabajar con LibreCAD](Información_útil_para_trabajar_con_LibreCAD)
     * [Práctica 1.2](Práctica_1.2)
     * [Práctica 1.3](Práctica_1.3)
     * [Práctica 1.4](Práctica_1.4)
